@@ -1,0 +1,9 @@
+.contact-form{ display:flex; flex-direction:column; gap:16px; max-width:640px; }
+.contact-form__row{ display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+.contact-form input, .contact-form textarea{
+  border:1px solid var(--tz-stone-200); border-radius:var(--radius-sm); padding:12px 14px;
+  font-family:var(--font-body); font-size:.95rem; background:#fff;
+}
+.contact-form input:focus, .contact-form textarea:focus{ outline:2px solid var(--orange); border-color:var(--orange); }
+.contact-form__success{ color:var(--tz-green-dark); font-weight:600; }
+@media (max-width:600px){ .contact-form__row{ grid-template-columns:1fr; } }

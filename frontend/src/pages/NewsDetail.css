@@ -1,0 +1,4 @@
+.news-detail{ max-width:820px; }
+.news-detail__meta{ display:flex; align-items:center; gap:16px; margin-bottom:20px; font-size:.85rem; color:var(--tz-ink-soft); }
+.news-detail__image{ height:320px; border-radius:var(--radius-md); background:linear-gradient(135deg, var(--tz-green) 0%, var(--tz-navy) 100%); margin-bottom:28px; }
+.news-detail__body{ font-size:1.05rem; line-height:1.9; color:var(--tz-ink-soft); margin-bottom:32px; }

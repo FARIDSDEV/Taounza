@@ -1,0 +1,6 @@
+.search-empty{ color:var(--tz-ink-soft); margin:32px 0; }
+.search-results{ display:flex; flex-direction:column; gap:12px; margin-top:24px; }
+.search-results li{ display:flex; align-items:center; gap:16px; background:#fff; border:1px solid var(--tz-stone-200); border-radius:var(--radius-sm); padding:16px 18px; }
+.search-results__type{ font-size:.72rem; font-weight:700; color:var(--tz-green-dark); background:var(--tz-stone-100); padding:4px 10px; border-radius:20px; flex:0 0 auto; }
+.search-results a{ font-weight:600; color:var(--tz-navy); }
+.search-results a:hover{ color:var(--orange-text); }

@@ -1,0 +1,36 @@
+/* Dark navy footer, same layout as the ESTBM reference: 4 columns, orange icons, hairline separator. */
+.footer{   width: 100%;
+  background:var(--footer-bg); color:var(--footer-text); margin-top:64px; }
+/* (.footer prefix on the grid rules: global.css is bundled after component CSS and .container would win otherwise) */
+.footer .footer__grid{ display:grid; grid-template-columns:1.25fr 1fr 1fr 1.25fr; gap:48px; padding:30px 2px 48px;margin-top: 700px; }
+
+.footer__logo{ width:72px; height:72px; border-radius:16px; margin-bottom:18px; }
+.footer .footer__about h3{ color:#fff; font-size:1.3rem; margin-bottom:12px; }
+.footer__about p{ color:var(--footer-text); line-height:2; font-size:.95rem; max-width:38ch; margin:0; }
+
+.footer h4{ color:#fff; font-size:1.3rem; margin-bottom:24px; }
+.footer__links{ display:flex; flex-direction:column; gap:14px; }
+.footer__links a{ display:flex; align-items:center; gap:10px; color:#fff; font-size:.95rem; transition:color .3s ease; }
+.footer__chev{ color:#fff; font-size:.72rem; flex:0 0 auto; transition:color .3s ease, transform .3s ease; }
+.footer__links a:hover, .footer__links a:hover .footer__chev{ color:var(--orange); }
+.footer__links a:hover .footer__chev{ transform:translateX(3px); }
+[dir="rtl"] .footer__links a:hover .footer__chev{ transform:translateX(-3px); }
+
+.footer__contact{ display:flex; flex-direction:column; gap:16px; font-size:.95rem; color:#fff; }
+.footer__contact li{ display:flex; align-items:flex-start; gap:14px; line-height:1.7; }
+.footer__contact svg{ color:var(--orange); margin-top:6px; flex:0 0 auto; }
+.footer__contact a{ color:#fff; transition:color .3s ease; }
+.footer__contact a:hover{ color:var(--orange); }
+.footer__social{ display:flex; flex-wrap:wrap; gap:12px; margin-top:26px; }
+.footer__social a{
+  width:42px; height:42px; border-radius:50%; background:var(--orange); color:#fff; font-size:1rem;
+  display:flex; align-items:center; justify-content:center;
+  transition:background .3s ease, color .3s ease, transform .3s ease;
+}
+.footer__social a:hover{ background:#fff; color:var(--orange); transform:translateY(-3px) rotate(-6deg); }
+
+.footer__bottom{ background:var(--footer-bg-2); border-top:1px solid var(--footer-line); }
+.footer .footer__bottom-inner{ padding:20px; display:flex; flex-direction:column; align-items:center; gap:4px; text-align:center; font-size:.88rem; color:var(--footer-text); }
+
+@media (max-width:1024px){ .footer .footer__grid{ grid-template-columns:repeat(2,1fr); gap:40px; } }
+@media (max-width:600px){ .footer .footer__grid{ grid-template-columns:1fr; padding:48px 20px 32px; } }

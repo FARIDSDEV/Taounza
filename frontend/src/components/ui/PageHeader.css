@@ -1,0 +1,5 @@
+.page-header{ background:linear-gradient(180deg, rgba(255,255,255,.9), var(--orange-light)); border-bottom:1px solid rgba(245,166,35,.3); padding:48px 0; }
+.page-header__inner{ display:flex; flex-direction:column; align-items:flex-start; gap:10px; }
+.page-header__inner h1{ font-size:var(--fs-h1); color:var(--black); }
+.page-header__inner h1::after{ content:''; display:block; width:72px; height:4px; border-radius:4px; margin-top:14px; background:linear-gradient(90deg,var(--orange),var(--orange-2)); }
+.page-header__inner p{ color:var(--gray-text); max-width:60ch; }

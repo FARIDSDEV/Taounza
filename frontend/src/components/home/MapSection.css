@@ -1,0 +1,4 @@
+.map-frame{ border-radius:var(--radius-md); overflow:hidden;
+             box-shadow:var(--shadow-sm);
+             border:1px solid var(--tz-stone-200);
+                }

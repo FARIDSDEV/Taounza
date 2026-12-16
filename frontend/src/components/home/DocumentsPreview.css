@@ -1,0 +1,14 @@
+.doc-list{ display:flex; flex-direction:column; gap:12px; }
+.doc-list__item{
+  display:flex; align-items:center; gap:16px; background:#fff; border:1px solid var(--tz-stone-200);
+  border-radius:var(--radius-sm); padding:14px 18px;
+}
+.doc-list__icon{ color:#c23b2f; font-size:1.4rem; flex:0 0 auto; }
+.doc-list__text{ display:flex; flex-direction:column; gap:2px; flex:1; }
+.doc-list__text span{ font-size:.8rem; color:var(--tz-ink-soft); }
+.doc-list__download{
+  width:36px; height:36px; border-radius:50%; border:1px solid var(--tz-stone-200);
+  background:transparent; display:flex; align-items:center; justify-content:center; color:var(--tz-navy);
+}
+.doc-list__download:hover{ background:var(--tz-navy); color:#fff; }
+.doc-list__download{ text-decoration:none; }

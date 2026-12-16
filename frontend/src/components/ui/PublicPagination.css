@@ -1,0 +1,4 @@
+.pub-pagination{ display:flex; align-items:center; justify-content:center; gap:16px; margin-top:32px; font-weight:700; color:var(--tz-navy); }
+.pub-pagination button{ background:#fff; border:1.5px solid var(--tz-stone-200); border-radius:20px; padding:8px 20px; font-weight:700; color:var(--tz-navy); }
+.pub-pagination button:hover:not(:disabled){ border-color:var(--orange-text); color:var(--orange-text); }
+.pub-pagination button:disabled{ opacity:.4; cursor:not-allowed; }

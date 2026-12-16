@@ -1,0 +1,7 @@
+.council-card{ padding:28px 20px; text-align:center; }
+.council-card__avatar{
+  width:84px; height:84px; border-radius:50%; margin:0 auto 16px;
+  background:linear-gradient(135deg, var(--tz-navy), var(--tz-green));
+}
+.council-card h3{ font-size:1rem; margin-bottom:4px; }
+.council-card p{ font-size:.85rem; color:var(--orange-text); font-weight:600; }

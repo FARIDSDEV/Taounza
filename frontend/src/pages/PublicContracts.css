@@ -1,0 +1,9 @@
+.contracts-table-wrap{ overflow-x:auto; margin:32px 0; background:#fff; border-radius:var(--radius-md); border:1px solid var(--tz-stone-200); }
+.contracts-table{ width:100%; border-collapse:collapse; font-size:.9rem; min-width:760px; }
+.contracts-table th{ text-align:start; background:var(--tz-stone-100); color:var(--tz-navy); padding:14px 18px; font-weight:700; }
+.contracts-table td{ padding:14px 18px; border-top:1px solid var(--tz-stone-200); color:var(--tz-ink-soft); }
+.contracts-table__ref{ font-weight:800; color:var(--tz-navy); }
+.contract-status{ font-weight:700; font-size:.78rem; padding:4px 12px; border-radius:20px; white-space:nowrap; }
+.contract-status--open{ background:#e7f1ea; color:var(--tz-green-dark); }
+.contract-status--closed{ background:#eef1f4; color:#5a6672; }
+.contract-status--awarded{ background:#fdf1e8; color:var(--tz-clay); }

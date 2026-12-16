@@ -1,0 +1,9 @@
+.search-overlay{
+  position:fixed; inset:0; background-image:url('/seamless-ornament-pattern_1442-21400.avif'); background-size:cover; z-index:100;
+  display:flex; align-items:center; justify-content:center; padding:20px;
+}
+.search-overlay__close{ position:absolute; top:8px; inset-inline-end:24px; background:none; border:none; color:#fff; font-size:1.6rem; }
+.search-overlay__form{ display:flex; align-items:center; gap:16px; width:100%; max-width:680px;background: var(--orange); border-radius:20px; padding:10px; margin-top:-400px; }
+.search-overlay__icon{ color:#000000; font-size:1.4rem; }
+.search-overlay__form input{ flex:1; background:transparent; border:none; outline:none; color:#000000; font-size:1.2rem; font-family:Arial, Helvetica, sans-serif; }
+.search-overlay__form input::placeholder{ color:#fff; }

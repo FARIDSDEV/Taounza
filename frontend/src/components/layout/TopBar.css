@@ -1,0 +1,17 @@
+.topbar{ background:var(--footer-bg); color: #fff; font-size:var(--fs-small); }
+.topbar__inner{ display:flex; align-items:center; justify-content:space-between; height:42px; gap:16px; }
+.topbar__group{ display:flex; align-items:center; gap:18px; }
+.topbar__link{ display:inline-flex; align-items:center; gap:6px; color: #fff; opacity:1; }
+.topbar__link:hover{ opacity:1; color:#fff;border-radius:20px;background: var(--orange-text) ; }
+.topbar__date{ display:flex; align-items:center; gap:8px; color:#fff; white-space:nowrap; }
+.topbar__date-sep{ opacity:.5; }
+.topbar__lang{ background:transparent; border:1px solid rgba(255,255,255,.3); color:#fff; 
+  padding:4px 12px; border-radius:20px; font-size:var(--fs-small);
+ }
+.topbar__lang:hover{ border-color:var(--orange-text) ;background: var(--orange-text) ; color:#fff; }
+.topbar__social{ display:flex; gap:12px; }
+.topbar__social a{ color:#dce7ec; font-size:16px; }
+.topbar__social a:hover{ color:var(--orange-text); }
+@media (max-width:768px){
+  .topbar__date{ display:none; }
+}

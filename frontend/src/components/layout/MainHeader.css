@@ -1,0 +1,97 @@
+/*.main-header{
+  position:relative;
+  //image from public/assets with a dark gradient overlay for contrast 
+  background-image: linear-gradient(120deg, rgba(8,30,48,0.7) 0%, rgba(8,30,48,0.55) 55%, rgba(10,70,50,0.55) 130%), url('/assets/Gemini_Generated_Image_yppr4yyppr4yyppr.jpeg');
+  background-size: cover, cover;
+  background-repeat: no-repeat, no-repeat;
+  background-blend-mode: overlay;
+  color:#fff; overflow:hidden;
+  min-height: 100px;
+}
+
+.main-header__inner{
+  position:relative; display:flex; align-items:center; justify-content:space-between;
+  padding:30px 20px; gap:24px; flex-wrap:wrap;
+}
+
+.main-header__logo{
+  width:250px; height:250px; border-radius:50%; background:transparent;
+  display:flex; align-items:center; justify-content:center; flex:0 0 auto;
+  box-shadow:none;
+}
+.main-header__logo img{ width:300px; height:300px; object-fit:contain; }
+.main-header__titles h1{ color:#fff; font-size:1.35rem; margin:0; }
+.main-header__titles p{ margin:0px 0 0; color:#cfe0e6; font-size:0.5rem; }
+
+.main-header__about{
+  display:inline-flex; align-items:center; gap:10px; color:#fff;
+  border:1px solid rgba(255,255,255,.35); padding:8px 16px; border-radius:30px;
+  font-size:.9rem; font-weight:600; transition:background .2s ease;
+}
+.main-header__about:hover{ background:rgba(255,255,255,.12); }
+.main-header__about .play{
+  width:26px; height:26px; border-radius:50%; background:var(--orange); color:var(--on-orange);
+  display:flex; align-items:center; justify-content:center; font-size:11px;
+}
+// The 300px logo + title no longer fit side by side on small screens: shrink, then stack. 
+@media (max-width:900px){
+  .main-header__logo, .main-header__logo img{ width: 200px; height: 200px; }
+}
+@media (max-width:640px){
+  .main-header__inner{ flex-direction:column; align-items:center; text-align:center; padding:20px; }
+  .main-header__brand{ flex-direction:column; gap:10px; }
+  .main-header__logo, .main-header__logo img{ width: 150px; height:150px; margin-top:2px; }
+  .main-header__titles h1{ font-size:1.2rem; }
+}*/
+
+/* HEADER */
+.main-header {
+  position: relative;
+  background-image:linear-gradient(120deg,rgba(94, 178, 241, 0.7),rgba(5, 38, 65, 0.55)),url('/assets/Gemini_Generated_Image_yppr4yyppr4yyppr.jpeg');
+  background-size: cover;
+  background-position: center;
+  color: #fff;
+  overflow: hidden;
+  min-height: 300px;
+}
+/* MAIN CONTAINER */
+.main-header__inner {width: 100%;max-width: none;min-height: 300px;display: flex;
+  align-items: center;justify-content: space-between;direction: ltr;padding: 20px 3%;gap: 20px;}
+/* LOGO + TITLE */
+.main-header__brand {display: flex;align-items: center;gap: 0px;flex: 0 1 auto;}
+/*FRENCH VERSION*/
+.main-header__inner.is-fr {flex-direction: row;}
+.main-header__inner.is-fr .main-header__brand {flex-direction: row;}
+.main-header__inner.is-fr .main-header__titles {direction: ltr;text-align: left;}
+
+/* ARABIC VERSION*/
+.main-header__inner.is-ar {flex-direction: row-reverse;}
+.main-header__inner.is-ar .main-header__brand {flex-direction: row-reverse;}
+.main-header__inner.is-ar .main-header__titles {direction: rtl;text-align: right;}
+/* LOGO */
+.main-header__logo {width: 250px;height: 250px;display: flex;align-items: center;justify-content: center;flex-shrink: 0;}
+.main-header__logo img {width: 100%; height: 100%;object-fit: contain}
+/* TITLES */
+.main-header__titles {flex: 0 1 auto;}
+.main-header__titles h1 { color: #fff;font-size: 1.35rem;; margin: 0;white-space: nowrap;}
+.main-header__titles p {color: #cfe0e6;font-family: Arial, Helvetica, sans-serif; font-size: 0.85rem;margin: 4px 0 0;}
+/* ABOUT BUTTON */
+.main-header__about {display: inline-flex;align-items: center;justify-content: center;gap: 10px;padding: 10px 20px;border: 1px solid rgba(255,255,255,.35); border-radius: 30px;
+  color: white;font-size: .9rem;font-weight: 600;white-space: nowrap;flex-shrink: 0;transition: background .3s ease;}
+.main-header__about:hover {
+  background: var(--orange-text);
+}
+.main-header__about .play {width: 30px;height: 30px;border-radius: 50%; background: var(--orange);color: var(--on-orange);display: flex;align-items: center; justify-content: center;}
+/* TABLET */
+@media (max-width: 900px) {
+  .main-header__inner {padding: 20px;}
+  .main-header__logo {width: 75px; height: 75px;}
+  .main-header__titles h1 { font-size: 1.1rem;}}
+/* MOBILE */
+@media (max-width: 640px) {
+  .main-header__inner {flex-direction: column !important;justify-content: center;align-items: center;padding: 25px 15px;}
+  .main-header__brand {flex-direction: column !important; gap: 10px; }
+  .main-header__titles {text-align: center !important;}
+  .main-header__titles h1 {font-size: 1.1rem;white-space: normal;}
+  .main-header__logo {width: 80px; height: 80px;}
+                           }

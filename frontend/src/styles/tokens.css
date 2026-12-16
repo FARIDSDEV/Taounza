@@ -1,0 +1,59 @@
+/* TAOUNZA — DESIGN TOKENS. Signature motif: 8-point khatam (zellige star), used as a section marker and in the page background. */
+:root{
+  /* ===== Brand palette (white + orange institutional identity, after the ESTBM reference) ===== */
+  --orange: #f99c06;          /* primary: icons, buttons, active links, decorative lines */
+  --orange-2: #f99c06;        /* secondary orange */
+  --orange-hover: #f99c06;    /* slightly darker, for hover states */
+  --orange-light: #FFF3DF;    /* icon tiles, soft highlights */
+  --orange-text: var(--orange); /* colour of orange TEXT links. #F5A623 on white is ~2:1 contrast;
+                                   switch to #B26A00 here for a more readable (WCAG AA) orange. */
+  --on-orange: #FFFFFF;       /* text on orange buttons. Switch to #101F50 for stronger contrast. */
+  --white: #FFFFFF;
+  --gray-light: #F7F7F7;
+  --gray-text: #777777;
+  --black: #171717;
+
+  /* Footer (dark navy, per the ESTBM footer capture) */
+  --footer-bg: #101F50;
+  --footer-bg-2: #0D1B45;
+  --footer-text: #E5E7EB;
+  --footer-line: rgba(255,255,255,0.10);
+
+  /* ===== Legacy names (used across components and the dashboard) mapped onto the palette ===== */
+  --tz-amber: var(--orange);
+  --tz-amber-dark: var(--orange-hover);
+  --tz-amber-text: var(--orange-text);
+  --tz-royal: var(--footer-bg);
+  --tz-card-gray: var(--gray-light);
+  --tz-blue: #1E40AF;
+  --tz-ink: var(--black);
+  --tz-ink-soft: var(--gray-text);
+  --tz-white: var(--white);
+  --tz-navy: #0B3B54;
+  --tz-navy-dark: #072835;
+  --tz-green: #1E6B45;
+  --tz-green-dark: #144A30;
+  --tz-clay: #f99c06;          /* kept for status badges ("en cours") */
+  --tz-gold: #f99c06;
+  --tz-stone-50: #FFFFFF;
+  --tz-stone-100: #F7F7F7;
+  --tz-stone-200: #E8E8E8;
+
+  --font-ar: 'Cairo', 'Segoe UI', sans-serif;
+  --font-fr: 'Inter', 'Cairo', sans-serif;
+
+  --fs-h1: clamp(2rem, 3vw + 1rem, 3.25rem);
+  --fs-h2: clamp(1.5rem, 1.6vw + 1rem, 2.25rem);
+  --fs-h3: 1.25rem;
+  --fs-body: 1rem;
+  --fs-small: 0.875rem;
+
+  --radius-sm: 6px;
+  --radius-md: 14px;
+  --container: 1240px;
+  --shadow-sm: 0 2px 10px rgba(0,0,0,0.06);
+  --shadow-md: 0 14px 30px rgba(0,0,0,0.12);
+}
+
+[dir="ltr"]{ --font-body: var(--font-fr); }
+[dir="rtl"]{ --font-body: var(--font-ar); }
